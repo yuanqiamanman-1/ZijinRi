@@ -6,6 +6,18 @@
 
 **[按区域找模型](models/README.md)　·　[共建说明](CONTRIBUTING.md)　·　[整校下载](https://github.com/yuanqiamanman-1/ZijinRi/releases/tag/21e11b-43c)　·　[资料署名](CREDITS.md)**
 
+## 漫游校园
+
+**[只下载漫游版 ZIP](https://github.com/yuanqiamanman-1/ZijinRi/archive/refs/heads/tour.zip)**　·　[操作说明](tour/README.md)　·　[下载共建仓库 ZIP](https://github.com/yuanqiamanman-1/ZijinRi/archive/refs/heads/main.zip)
+
+1. 完整解压 ZIP。只下载漫游版时打开解压目录内的 **index.html**，下载整个仓库时打开 **tour/index.html**。
+2. 用桌面版 Chrome 或 Edge 点击 **选择 media 文件夹**，选中网页旁边的 **media**。文件只在本机读取，不用登录。请保留全部资源和目录结构。
+3. 按 **G** 搜索地点，拖动鼠标转向，**WASD** 移动，**F** 切换步行与飞行。试试 **阳明桥** 或 **基础馆门前**，再用数字 **1–5** 调整日照。
+
+需要频繁启动时，装有 Python 3 的 Windows 用户可双击同目录的 **start.cmd**，也可执行 `python serve.py`。只在本机提供服务。
+
+**想一起改模型？** 从下方分区索引选择一个区域。在漫游中到达对应地点，按 **B** 叠加本机 GLB，核对比例与接缝。再次按 **B** 移除。叠加仅供目视检查，原建筑和碰撞保持不变。
+
 ## 从哪里开始
 
 | 目标 | 下载与使用 |
@@ -15,7 +27,7 @@
 | 在 Blender 中编辑 | 打开[共建版 BLEND](https://github.com/yuanqiamanman-1/ZijinRi/releases/download/21e11b-43c/ZijinRi-Editable.blend)，可按集合和中文名称搜索。保留 5,500 个网格对象和基础材质，已在 Blender 5.3.1 中重开检查。 |
 | 核对文件 | 查看[分区文件 SHA-256](models/catalog.csv)和[整校文件校验表](SHA256SUMS)。 |
 
-共建版 BLEND 用于结构编辑。贴图与实例布局请参考 GLB。动态水面、光照、碰撞和漫游控制属于运行端，打开模型时的显示效果因查看器而异。
+共建版 BLEND 用于结构编辑。贴图与实例布局请参考 GLB。动态水面、光照、碰撞和相机控制已包含在 [tour](tour) 中。单独打开静态模型时的显示效果因查看器而异。
 
 ## 选一个地点
 

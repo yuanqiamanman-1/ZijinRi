@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' file:; style-src 'self' 'unsafe-inline' file:; img-src 'self' data: blob: file:; connect-src 'self' blob: data:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#14222c">
+<link rel="icon" href="data:,">
+<title>紫金日 · 紫金港校园漫游 21E11B / Trial43C</title>
+<link rel="stylesheet" href="./viewer.css">
+
+</head>
+<body>
+<canvas id="view" tabindex="0" aria-label="三维校园。拖动转向，W A S D 移动，按问号查看操作。"></canvas>
+<div id="loading" role="status"><div><small>浙江大学　/　紫金港校区</small><h1>紫金日</h1><div id="offline" hidden><p>选择与此页面同目录的 <b>media</b> 文件夹，载入校园。</p><button class="primary" id="pick">选择 media 文件夹</button><input type="file" webkitdirectory multiple hidden id="folder"><p>文件只在本机读取。浏览器可能将选择目录提示为“上传”。</p></div><p id="status">正在读取校园数据</p><progress id="progress" value="0" max="1"></progress></div></div>
+<div id="ui" hidden>
+  <header>
+    <div class="brand"><small>浙江大学　 /　 紫金港校区</small><h1 id="title">校园漫游</h1></div>
+    <div class="right">
+      <button id="inspect" title="叠加本机 GLB（B）">共建</button><input type="file" id="part" hidden accept=".glb"><button id="photo" title="摄影模式（P）"><svg viewBox="0 0 24 24"><path d="M3 7h4l2-3h6l2 3h4v13H3z"/><circle cx="12" cy="13" r="4"/></svg><span>摄影</span></button>
+      <button id="help" aria-label="操作说明" title="操作说明（?）">?</button>
+      <button id="hide" aria-label="隐藏界面" title="隐藏界面（H）"><svg viewBox="0 0 24 24"><path d="M3 8V3h5m8 0h5v5m0 8v5h-5m-8 0H3v-5"/></svg></button>
+    </div>
+  </header>
+  <aside id="panel" hidden>
+    <div class="panelHead"><strong id="panelTitle"></strong><button id="close" aria-label="关闭">×</button></div>
+    <div id="content"></div>
+  </aside>
+  <div id="perf" hidden></div>
+  <output id="toast" hidden></output>
+  <div id="reticle" hidden>+</div>
+  <div class="dock">
+    <div class="readout"><span id="direction">北</span><span id="altitude"></span><span id="recording"></span></div>
+    <nav aria-label="漫游工具">
+      <button id="places" title="跳转地点（G）"><svg viewBox="0 0 24 24"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.5"/></svg>地点</button>
+      <button id="mode" title="切换步行或飞行（F）">飞行</button>
+      <button id="light" title="选择日照（1–5）"></button>
+      <button id="shots" title="存取机位">机位</button>
+      <button id="routes" title="记录和回放路线">路线</button>
+    </nav>
+    <div class="tips">拖动转向　WASD 移动　H 隐藏</div>
+  </div>
+  <footer><a href="credits.txt" target="_blank" rel="noopener">紫金日 · 资料署名</a>　·　<a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© OpenStreetMap contributors</a>　·　J 光照对比　K 离线光度　L 切换机位　·　天空 Poly Haven / Blender　·　<a href="https://huggingface.co/datasets/digitalrealitylab/HSRD-100" target="_blank" rel="noopener noreferrer" title="访客模型由 Digital Reality Lab 提供，已调整网格、纹理和摆位">访客 HSRD-100 · Digital Reality Lab</a> <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a></footer>
+</div>
+<input type="file" id="routeFile" hidden accept="application/json,.json">
+<script src="zijin.js"></script>
+</body>
+</html>
