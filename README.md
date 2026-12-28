@@ -1,6 +1,12 @@
 # 紫金日
 
-浙江大学紫金港校区三维地图 · 21E11B / Trial43C
+浙江大学紫金港校区三维地图 · C21 漫游预览 · Trial43C 静态共建版
+
+**[下载 C21 漫游 ZIP](https://github.com/yuanqiamanman-1/ZijinRi/archive/refs/heads/tour.zip)**　·　[查看 72 个新增或更新的场景模型](models/C21.csv)　·　[下载旧版 43C 漫游](https://github.com/yuanqiamanman-1/ZijinRi/archive/1c85e0f699e6df470dcbdf0b17140f6b76dd0a04.zip)
+
+C21 预览更新了东南连廊与台阶、宿舍外墙、门厅玻璃和道路绿化。解压后请为漫游目录预留至少 1.3 GB。欢迎在同一路口切换光照，检查临水通道、入口台阶和立面接缝。提交反馈时请写明地点、行走方向和光照预设。
+
+**版本说明**　C21 仍在试验，局部室内与通行条件为模拟。下方 172 个独立模型、整校 GLB、Blender 工程和原有影像仍对应 Trial43C。C21 场景模型位于 [tour/media/data](tour/media/data)，部分模型引用同目录或 tex 子目录中的纹理。
 
 ![从启真湖望向行政塔](images/qizhen.jpg)
 
