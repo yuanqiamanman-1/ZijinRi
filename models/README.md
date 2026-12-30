@@ -1,6 +1,12 @@
 # 模型分区索引
 
-## C21 漫游预览
+## 82A 漫游预览
+
+相对 C21，本次新增 23 个场景 GLB，另有 8 个更新。按 [82A 文件清单](82A.csv) 的 path 从仓库根目录取用，校验值对应公开版文件。external_textures 大于零时请保留 [data](../tour/media/data) 内的相对路径和纹理。整校编辑工程仍为 Trial43C。
+
+## C21 历史预览
+
+[C21 对应文件快照](https://github.com/yuanqiamanman-1/ZijinRi/tree/b81cd11046b543b57ffe14cf27f98b5c75f2220e/tour/media/data) 的校验值仅对应旧版。
 
 相比 Trial43C，C21 新增 46 个场景 GLB，另有 26 个更新。详见 [C21 文件清单](C21.csv)。按 path 从仓库根目录查找文件，external_textures 表示外部纹理引用数。若该值大于零，请一并保留 [data 目录](../tour/media/data) 及其相对路径。浏览器内的共建叠加只接收纹理已内嵌的 GLB。
 

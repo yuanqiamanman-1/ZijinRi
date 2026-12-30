@@ -1,12 +1,12 @@
 # 紫金日
 
-浙江大学紫金港校区三维地图 · C21 漫游预览 · Trial43C 静态共建版
+浙江大学紫金港校区三维地图 · 82A 漫游预览 · Trial43C 静态共建版
 
-**[下载 C21 漫游 ZIP](https://github.com/yuanqiamanman-1/ZijinRi/archive/refs/heads/tour.zip)**　·　[查看 72 个新增或更新的场景模型](models/C21.csv)　·　[下载旧版 43C 漫游](https://github.com/yuanqiamanman-1/ZijinRi/archive/1c85e0f699e6df470dcbdf0b17140f6b76dd0a04.zip)
+**[下载 82A 漫游 ZIP](https://github.com/yuanqiamanman-1/ZijinRi/archive/refs/heads/tour.zip)**　·　[查看 31 个新增或更新的场景模型](models/82A.csv)　·　[下载 C21 漫游](https://github.com/yuanqiamanman-1/ZijinRi/archive/7f5be036032c6f8d8cd79de67b1db0abcea13031.zip)　·　[下载 Trial43C 漫游](https://github.com/yuanqiamanman-1/ZijinRi/archive/1c85e0f699e6df470dcbdf0b17140f6b76dd0a04.zip)
 
-C21 预览更新了东南连廊与台阶、宿舍外墙、门厅玻璃和道路绿化。解压后请为漫游目录预留至少 1.3 GB。欢迎在同一路口切换光照，检查临水通道、入口台阶和立面接缝。提交反馈时请写明地点、行走方向和光照预设。
+打开漫游，从东二沿街出发。可以沿树荫观察路面与车列，去白沙学园查看草地和步道的边界，或到启真湖西岸比较不同光照下的倒影。完整解压后请为漫游目录预留至少 1.5 GB。
 
-**版本说明**　C21 仍在试验，局部室内与通行条件为模拟。下方 172 个独立模型、整校 GLB、Blender 工程和原有影像仍对应 Trial43C。C21 场景模型位于 [tour/media/data](tour/media/data)，部分模型引用同目录或 tex 子目录中的纹理。
+**版本说明**　82A 为尚未正式合入的预览，局部草叶高光、门厅亮度与行走边界仍有误差。反馈时请附地点、行走方向和光照预设。[场景模型](tour/media/data) 部分引用外部纹理。下方 172 个独立模型、整校 GLB、Blender 工程和展示影像仍对应 Trial43C。
 
 ![从启真湖望向行政塔](images/qizhen.jpg)
 
